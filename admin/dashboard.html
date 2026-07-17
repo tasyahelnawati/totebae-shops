@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Admin</title>
+
+<link rel="stylesheet" href="../css/admin.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>ToteBae Admin</h2>
+
+<a href="dashboard.html">🏠 Dashboard</a>
+
+<a href="products.html">👜 Produk</a>
+
+<a href="orders.html">📦 Pesanan</a>
+
+<a href="customers.html">👤 Customer</a>
+
+<a href="#" onclick="logoutAdmin()">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+    <div class="topbar">
+
+    <div>
+        <h1>Dashboard Admin</h1>
+        <p>Selamat Datang, Admin ToteBae 👋</p>
+    </div>
+
+    <div class="admin-profile">
+
+        <img src="../images/admin.png" alt="Admin">
+
+        <div>
+            <h4>Administrator</h4>
+            <span>Online</span>
+        </div>
+
+    </div>
+
+</div>
+
+    <div class="cards">
+
+        <div class="card pink">
+            <h3>👜 Total Produk</h3>
+            <h2 id="totalProduk">0</h2>
+        </div>
+
+        <div class="card blue">
+            <h3>📦 Total Pesanan</h3>
+            <h2 id="totalPesanan">0</h2>
+        </div>
+
+        <div class="card green">
+            <h3>👥 Total Customer</h3>
+            <h2 id="totalCustomer">0</h2>
+        </div>
+
+        <div class="card orange">
+            <h3>💰 Pendapatan</h3>
+            <h2 id="totalPendapatan">Rp0</h2>
+        </div>
+
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="recent-orders">
+
+            <h2>Pesanan Terbaru</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>Total</th>
+                        <th>Pembayaran</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="recentOrders">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="info-box">
+
+            <h2>Informasi</h2>
+
+            <p>🛍 Selamat datang di Admin ToteBae.</p>
+
+            <p>📈 Pantau penjualan setiap hari.</p>
+
+            <p>⭐ Produk terlaris akan muncul di sini.</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../js/admin.js"></script>
+
+</body>
+</html>

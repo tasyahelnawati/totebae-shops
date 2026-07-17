@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToteBae - Cute Totebags</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Loading Screen -->
+<div id="loader">
+    <div class="loader-content">
+
+        <div class="logo-loader">
+        <img src="images/logo.png" alt="ToteBae Logo">
+        </div>
+        <!-- Spinner -->
+        <div class="spinner"></div>
+        <!-- Sakura Effect -->
+<div class="petals">
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+</div>
+        <h1>Bloom Beauty</h1>
+
+        <p>Cute & Eco Friendly Totebags</p>
+
+    </div>
+</div>
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>Tote<span>Bae</span></h2>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#catalog">Catalog</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <div class="nav-right">
+
+    <input type="text"
+           id="searchInput"
+           placeholder="Cari totebag...">
+<a href="admin/login.html" class="admin-btn">
+    👨‍💼 Admin
+</a>
+    <button id="wishlistBtn" class="cart-btn">
+        ❤️ <span id="wishlistCount">0</span>
+    </button>
+
+    <button id="cartBtn" class="cart-btn">
+        🛒 <span id="cartCount">0</span>
+    </button>
+
+</div>
+        </nav>
+    </header>
+
+    <section class="hero-slider" id="home">
+
+    <!-- Slide 1 -->
+    <div class="slide active">
+        <div class="hero-content">
+            <h1>Express Your Style with <span>ToteBae</span></h1>
+            <p>
+                Koleksi totebag aesthetic yang lucu, premium,
+                dan ramah lingkungan.
+            </p>
+
+            <a href="#catalog" class="btn">
+                Shop Now ✨
+            </a>
+        </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+        <div class="hero-content">
+            <h1>🌸 New Arrival</h1>
+            <p>
+                Temukan koleksi terbaru dengan warna pastel
+                yang cocok untuk aktivitas sehari-hari.
+            </p>
+
+            <a href="#catalog" class="btn">
+                Lihat Koleksi
+            </a>
+        </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+        <div class="hero-content">
+            <h1>🚚 Free Shipping</h1>
+            <p>
+                Gratis ongkir untuk pembelian minimal
+                Rp200.000 di seluruh Indonesia.
+            </p>
+
+            <a href="#catalog" class="btn">
+                Belanja Sekarang
+            </a>
+        </div>
+    </div>
+
+</section>
+<section class="features">
+
+    <div class="feature-box">
+        <div class="icon">🚚</div>
+        <h3>Gratis Ongkir</h3>
+        <p>Minimal pembelian Rp200.000</p>
+    </div>
+
+    <div class="feature-box">
+        <div class="icon">👜</div>
+        <h3>Produk Premium</h3>
+        <p>Material berkualitas dan tahan lama.</p>
+    </div>
+
+    <div class="feature-box">
+        <div class="icon">💳</div>
+        <h3>Pembayaran Aman</h3>
+        <p>Mendukung Transfer Bank, QRIS, dan COD.</p>
+    </div>
+
+    <div class="feature-box">
+        <div class="icon">⭐</div>
+        <h3>Rating 4.9</h3>
+        <p>Dipercaya oleh ratusan pelanggan.</p>
+    </div>
+
+</section>
+<!-- KATEGORI -->
+<section class="categories">
+
+    <div class="section-title">
+        <h2>Kategori Produk</h2>
+        <p>Pilih kategori favoritmu ✨</p>
+    </div>
+
+    <div class="category-container">
+
+        <div class="category-card">
+            <span>👜</span>
+            <h3>Totebag</h3>
+        </div>
+
+        <div class="category-card">
+            <span>🎒</span>
+            <h3>Backpack</h3>
+        </div>
+
+        <div class="category-card">
+            <span>👝</span>
+            <h3>Handbag</h3>
+        </div>
+
+        <div class="category-card">
+            <span>🎁</span>
+            <h3>Accessories</h3>
+        </div>
+
+    </div>
+
+</section>
+    <!-- ================= CATALOG ================= -->
+    <section id="catalog" class="catalog" data-aos="fade-up">
+        <h2 data-aos="fade-up">Our Cute Collections</h2>
+
+        <!-- FILTER -->
+
+        <div class="filter-buttons" data-aos="fade-up">
+
+            <button class="active" data-filter="all">All</button>
+
+            <button data-filter="canvas">Canvas</button>
+
+            <button data-filter="corduroy">Corduroy</button>
+
+            <button data-filter="leather">Leather</button>
+
+            <button data-filter="mini">Mini</button>
+
+        </div>
+
+        <!-- PRODUCT GRID -->
+
+        <div class="product-grid">
+
+            <!-- PRODUCT 1 -->
+
+            <div class="product-card"
+                 data-category="canvas"
+                 data-aos="zoom-in"
+                 data-aos-delay="100">
+<div class="promo-badge">
+BEST SELLER
+</div>
+                <img src="./images/tote1.jpg" alt="Canvas Bloom">
+                <button class="wishlist-btn">🤍</button>
+                <h3>Canvas Bloom</h3>
+
+<div class="rating">
+⭐⭐⭐⭐⭐
+<span>(120)</span>
+</div>
+
+
+<p class="price">
+Rp 79.000
+</p>
+
+
+<div class="stock">
+Stok tersedia : 25 pcs
+</div>
+
+
+<div class="discount">
+🔥 Diskon 10%
+</div>
+
+                <button class="detail-btn">Detail</button>
+
+                <button class="add-cart">
+                Tambah Keranjang
+                </button>
+
+            </div>
+
+            <!-- PRODUCT 2 -->
+
+            <div class="product-card"
+                 data-category="canvas"
+                 data-aos="zoom-in"
+                 data-aos-delay="100">
+
+            <img src="images/tote2.jpg" alt="Pastel Dream">
+                <button class="wishlist-btn">🤍</button>
+                <h3>Pastel Dream</h3>
+
+            <p>Rp 85.000</p>
+
+                <button class="detail-btn">Detail</button>
+
+
+                <button class="add-cart">
+                Tambah Keranjang
+                </button>
+
+            </div>
+
+            <!-- PRODUCT 3 -->
+
+            <div class="product-card"
+                 data-category="corduroy"
+                 data-aos="zoom-in"
+                 data-aos-delay="300">
+
+                <img src="images/tote3.jpg" alt="Corduroy Brown">
+                <button class="wishlist-btn">🤍</button>
+                <h3>Corduroy Brown</h3>
+
+                <p>Rp 99.000</p>
+
+                <button class="detail-btn">Detail</button>
+
+
+                <button class="add-cart">
+                Tambah Keranjang
+                </button>
+
+            </div>
+
+            <!-- PRODUCT 4 -->
+
+            <div class="product-card"
+
+                 data-category="corduroy"
+                 data-aos="zoom-in"
+                 data-aos-delay="400">
+
+                <img src="images/tote4.jpg" alt="Corduroy Cream">
+                <button class="wishlist-btn">🤍</button>
+                <h3>Corduroy Cream</h3>
+
+                <p>Rp 99.000</p>
+
+                <button class="detail-btn">Detail</button>
+
+
+                <button class="add-cart">
+                Tambah Keranjang
+                </button>
+
+            </div>
+
+            <!-- PRODUCT 5 -->
+
+            <div class="product-card"
+                 data-category="leather"
+                 data-aos="zoom-in"
+                 data-aos-delay="500">
+<div class="promo-badge premium">
+PREMIUM ✨
+</div>
+                <img src="images/tote5.jpg" alt="Leather Chic">
+                <button class="wishlist-btn">🤍</button>
+                <h3>Leather Chic</h3>
+
+                <p>Rp 149.000</p>
+
+                <button class="detail-btn">Detail</button>
+
+
+                <button class="add-cart">
+                Tambah Keranjang
+                </button>
+
+            </div>
+
+            <!-- PRODUCT 6 -->
+
+            <div class="product-card"
+                 data-category="leather"
+                 data-aos="zoom-in"
+                 data-aos-delay="600">
+
+                <img src="images/tote6.jpg" alt="Black Elegance">
+                <button class="wishlist-btn">🤍</button>
+                <h3>Black Elegance</h3>
+
+                <p>Rp 159.000</p>
+
+                <button class="detail-btn">Detail</button>
+
+
+                <button class="add-cart">
+                Tambah Keranjang
+                </button>
+
+            </div>
+
+            <!-- PRODUCT 7 -->
+
+            <div class="product-card"
+                 data-category="mini"
+                 data-aos="zoom-in"
+                 data-aos-delay="700">
+
+                <img src="images/tote7.jpg" alt="Mini Pink">
+                <button class="wishlist-btn">🤍</button>
+                <h3>Mini Pink</h3>
+
+                <p>Rp 69.000</p>
+
+                <button class="detail-btn">Detail</button>
+
+
+                <button class="add-cart">
+                Tambah Keranjang
+                </button>
+
+            </div>
+
+            <!-- PRODUCT 8 -->
+
+            <div class="product-card"
+                 data-category="mini"
+                 data-aos="zoom-in"
+                 data-aos-delay="800">
+
+                <img src="images/tote8.jpg" alt="Mini Sage">
+                <button class="wishlist-btn">🤍</button>
+                <h3>Mini Sage</h3>
+
+                <p>Rp 69.000</p>
+
+                <button class="detail-btn">Detail</button>
+
+
+                <button class="add-cart">
+                Tambah Keranjang
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ===========================
+     WISHLIST
+=========================== -->
+
+<section id="wishlist" class="wishlist">
+
+    <h2>❤️ Wishlist</h2>
+
+    <div id="wishlistItems">
+
+        <p class="empty-history">
+            Wishlist masih kosong.
+        </p>
+
+    </div>
+
+</section>
+    <!-- ===========================
+     ORDER HISTORY
+=========================== -->
+
+<section id="history" class="order-history">
+
+    <h2>📦 Riwayat Pesanan</h2>
+
+    <div id="historyList">
+
+        <p class="empty-history">
+            Belum ada pesanan.
+        </p>
+
+    </div>
+
+</section>
+    <!-- CART SIDEBAR -->
+    <aside id="cartSidebar" class="cart-sidebar">
+
+        <div class="cart-header">
+            <h2>Keranjang</h2>
+            <button id="closeCart">&times;</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-footer">
+
+            <h3>Total : <span id="cartTotal">Rp0</span></h3>
+
+            <button id="checkoutBtn">
+                Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- FOOTER -->
+     <footer id="about" data-aos="fade-up">
+
+    <h2>ToteBae</h2>
+
+    <p>
+        Your daily dose of cuteness.
+        Eco-friendly totebags for your everyday style.
+    </p>
+
+    <div class="social-media">
+
+        <a href="https://www.instagram.com/tsy_hlnwt12?igsh=MWo0MWt5dzVyemp0aw==">
+    📷 Instagram
+</a>
+        </a>
+
+        <a href="https://www.tiktok.com/@tsy_hnwt?_r=1&_t=ZS-97q4aD7B6dJ">
+    🎵 TikTok
+</a>
+        </a>
+
+        <a href="https://wa.me/62895358276363" target="_blank">
+    💬 WhatsApp
+</a>
+        </a>
+
+        <a href="mailto:tasyahelnawati21@gmail.com">
+            ✉️ Email
+        </a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 ToteBae. All Rights Reserved.
+    </p>
+
+</footer>
+<!-- DETAIL MODAL -->
+
+<div id="detailModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close-modal">&times;</span>
+
+        <img id="modalImage" src="" alt="">
+
+        <h2 id="modalTitle"></h2>
+
+        <h3 id="modalPrice"></h3>
+
+        <p id="modalDescription"></p>
+
+        <button id="modalAddCart" class="modal-cart-btn">
+            🛒 Tambah ke Keranjang
+        </button>
+<button id="modalWishlist" class="modal-cart-btn">
+    ❤️ Tambah ke Wishlist
+</button>
+    </div>
+
+</div>
+<!-- TOAST NOTIFICATION -->
+<div id="toast" class="toast">
+    Produk berhasil ditambahkan!
+</div>
+<!-- ===========================
+     CHECKOUT MODAL
+=========================== -->
+
+<div id="checkoutModal" class="modal">
+
+    <div class="modal-content">
+
+        <span id="closeCheckout" class="close-modal">&times;</span>
+
+        <h2>🛍 Checkout</h2>
+
+        <input type="text" id="customerName" placeholder="Nama Lengkap">
+
+        <input type="email" id="customerEmail" placeholder="Email">
+
+        <input type="text" id="customerPhone" placeholder="Nomor HP">
+
+        <textarea id="customerAddress" placeholder="Alamat Lengkap"></textarea>
+
+        <h3>Metode Pembayaran</h3>
+
+        <select id="paymentMethod">
+
+            <option value="">-- Pilih Metode --</option>
+
+            <option value="qris">QRIS</option>
+
+            <option value="transfer">Transfer Bank</option>
+
+            <option value="cod">COD (Cash On Delivery)</option>
+
+        </select>
+
+        <button id="continuePayment">
+            Lanjut Pembayaran
+        </button>
+
+    </div>
+
+</div>
+<!-- ===========================
+     PAYMENT MODAL
+=========================== -->
+
+<div id="paymentModal" class="modal">
+
+    <div class="modal-content">
+
+        <span id="closePayment" class="close-modal">&times;</span>
+
+        <h2>Pembayaran</h2>
+
+
+        <div id="paymentContent">
+
+
+            <!-- QRIS PAYMENT -->
+
+            <div class="payment-box">
+
+                <h3>QRIS ToteBae Store</h3>
+
+                <img src="images/qris.jpeg" 
+                alt="QRIS Payment">
+
+
+                <p>
+                Scan QR Code untuk melakukan pembayaran
+                </p>
+
+
+                <button onclick="finishPayment()">
+
+                Saya Sudah Membayar
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</div>
+<!-- ===========================
+     ORDER SUCCESS MODAL
+=========================== -->
+
+<div id="successModal" class="modal">
+
+    <div class="success-content">
+
+        <div class="success-icon">
+            ✅
+        </div>
+
+        <h2>Pembayaran Berhasil!</h2>
+
+        <p>
+            Terima kasih telah berbelanja di
+            <b>ToteBae</b>.
+        </p>
+
+        <div class="order-info">
+
+            <p>
+                <strong>No. Pesanan</strong>
+            </p>
+
+            <h3 id="orderNumber"></h3>
+
+            <p>
+                <strong>Total Pembayaran</strong>
+            </p>
+
+            <h3 id="orderTotal"></h3>
+
+        </div>
+
+        <button id="closeSuccess">
+
+            Kembali Belanja
+
+        </button>
+
+    </div>
+
+</div>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
